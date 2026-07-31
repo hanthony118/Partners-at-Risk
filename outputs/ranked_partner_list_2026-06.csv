@@ -1,0 +1,211 @@
+Partner,Report Month,Quadrant (Model),Display Label,Negative Revenue Flag,Rank in Quadrant,Net Revenue,NR MoM %,NR YoY %,Volume,Merchant Count,Risk Tier,Risk Reason
+Partner Quicksilver,2026-06,Protect,Protect,False,1,332207.59,0.0202881327560789,-0.05388423348792256,18873861.97,288,High,merchant count declining; elevated high-risk merchant count
+Partner Osprey,2026-06,Protect,Protect,False,2,315569.21,0.01417276266942127,-0.08371053151953212,18563018.29,317,High,merchant count declining; elevated high-risk merchant count
+Partner Bramblewood,2026-06,Protect,Protect,False,3,103163.09,-0.023773717452099243,-0.043471575735875505,5565990.65,82,High,merchant count declining; elevated high-risk merchant count
+Partner Lookout,2026-06,Protect,Protect,False,4,91008.23,-0.04188959362296572,-0.23589376074548968,5183101.2,77,High,merchant count declining; volume per merchant declining
+Partner Sunfield,2026-06,Protect,Protect,False,5,58931.96,-0.02023428629113999,-0.3889584956286158,3404602.78,95,High,merchant count declining; volume per merchant declining
+Partner Sandpiper,2026-06,Protect,Protect,False,6,57708.77,0.000335156858107964,-0.3804367893964978,3369786.45,66,High,merchant count declining; elevated high-risk merchant count
+Partner Falcon,2026-06,Protect,Protect,False,7,55774.71,-0.03647380466829002,-0.43922729524327586,3346439.13,91,High,merchant count declining; volume per merchant declining; elevated high-risk merchant count
+Partner Brook,2026-06,Protect,Protect,False,8,52321.95,-0.06484189082627459,-0.5414494014648699,3102123.4699999997,87,High,merchant count declining; volume per merchant declining
+Partner Wexford,2026-06,Watch,Watch,False,1,643037.53,0.0044426857256702436,0.05757137150032993,36149567.07,446,Medium,elevated high-risk merchant count
+Partner Theta,2026-06,Watch,Watch,False,2,382958.83,0.01487631549234068,-0.06614301559135084,22979695.29,332,Medium,elevated high-risk merchant count
+Partner Zenith,2026-06,Watch,Watch,False,3,273119.25,-0.03344908928452898,-0.4136894766932436,15605053.08,247,Medium,merchant count declining
+Partner Hazelmoor,2026-06,Watch,Watch,False,4,143016.61,0.08345651541404878,-0.17152928631809172,7976655.26,116,Medium,merchant count declining
+Partner Marigold,2026-06,Watch,Watch,False,5,142539.7,-0.038795261256696946,-0.11429791471250628,8750341.27,103,Medium,merchant count declining
+Partner Eastfield,2026-06,Watch,Watch,False,6,127721.31,0.0177804815241091,-0.052610989780220135,7570300.98,114,Medium,merchant count declining
+Partner Prescott,2026-06,Watch,Watch,False,7,123018.96,-0.0019150504074706997,-0.11597398862390217,7048628.35,95,Medium,merchant count declining
+Partner Mesa,2026-06,Watch,Watch,False,8,121739.36,0.043141916852295646,-0.04831644671574223,7129918.44,86,Medium,merchant count declining
+Partner Palisade,2026-06,Watch,Watch,False,9,119303.8,-0.02800916341138639,-0.08098810997376414,7183186.54,73,Medium,merchant count declining
+Partner Sterling,2026-06,Watch,Watch,False,10,119294.4,-0.0017529648745370217,-0.11150591234100671,7254434.59,127,Medium,merchant count declining
+Partner Wellspring,2026-06,Watch,Watch,False,11,111759.69,0.01224434072156474,-0.08301126233648788,5984484.79,114,Medium,merchant count declining
+Partner Ravine,2026-06,Watch,Watch,False,12,103534.77,-0.014612949202295538,-0.024882584291295144,5672936.89,83,Medium,merchant count declining
+Partner Copperfield,2026-06,Watch,Watch,False,13,82173.11,0.0010863506135096238,-0.024955676438177542,4957780.36,61,Medium,merchant count declining
+Partner Sparrow,2026-06,Watch,Watch,False,14,81069.68,-0.012960332507940795,-0.09871756429965517,4896615.18,73,Medium,merchant count declining
+Partner Horizon,2026-06,Watch,Watch,False,15,81002.52,0.002537999506535006,-0.3136541605972167,4547990.41,76,Medium,merchant count declining
+Partner Ledger,2026-06,Watch,Watch,False,16,78796.81,-0.03312873321872091,-0.05523439600607515,4635824.32,73,Medium,merchant count declining
+Partner Quarry,2026-06,Watch,Watch,False,17,70691.73,0.01667933898893239,-0.15918197865984507,3832988.58,68,Medium,merchant count declining
+Partner Waterline,2026-06,Watch,Watch,False,18,70339.84,-0.024103448468152933,-0.3774330191836484,4423748.49,95,Medium,merchant count declining
+Partner Harbor,2026-06,Watch,Watch,False,19,58407.57,-0.050439695480748774,-0.41965174126856836,3701578.14,68,Medium,merchant count declining
+Partner Foothill,2026-06,Watch,Watch,False,20,57444.86,-0.026760781117622933,-0.03175583698271238,3334943.48,27,Medium,merchant count declining
+Partner Woodhaven,2026-06,Watch,Watch,False,21,52846.25,0.0247759460224611,-0.3557005049763853,3026926.31,60,Medium,merchant count declining
+Partner Southwind,2026-06,Watch,Watch,False,22,50099.159999999996,-0.029053046654474862,-0.33934115270306253,2960479.02,51,Medium,merchant count declining
+Partner Ironwood,2026-06,Watch,Watch,False,23,49598.2,-0.03452808144463535,-0.11772610797118215,2875451.7800000003,44,Medium,merchant count declining
+Partner Homestead,2026-06,Watch,Watch,False,24,46051.55,-0.04753715317703815,-0.36943105074833027,2761072.68,55,Medium,merchant count declining
+Partner Highland,2026-06,Anchor,Anchor,False,1,676146.1,0.008190977151626857,0.10829714974220285,39026666.35,436,Low,no active risk flags
+Partner Windermere,2026-06,Anchor,Anchor,False,2,437744.69,0.02927781829098359,0.05659463509572726,25204358.42,258,Low,no active risk flags
+Partner Mapleridge,2026-06,Anchor,Anchor,False,3,323639.98,0.05650052174979829,0.0822215593568062,18275243.669999998,266,Low,no active risk flags
+Partner Streamside,2026-06,Anchor,Anchor,False,4,277552.34,-0.030807218181074115,0.14975464905036337,15268025.67,135,Low,no active risk flags
+Partner Pathway,2026-06,Anchor,Anchor,False,5,235312.55000000002,0.006045449793891804,0.08364655093953695,14274109.0,107,Low,no active risk flags
+Partner Basin,2026-06,Anchor,Anchor,False,6,202852.05000000002,0.030790530015024326,0.07539829871580289,11682677.58,137,Low,no active risk flags
+Partner Oakhaven,2026-06,Anchor,Anchor,False,7,175339.29,0.034745140021357396,0.12638490113744577,9745898.87,129,Low,no active risk flags
+Partner Reef,2026-06,Anchor,Anchor,False,8,165332.49,0.046661197871870584,0.22709408214575083,9195782.96,85,Low,no active risk flags
+Partner Larkspur,2026-06,Anchor,Anchor,False,9,153019.58,0.017793193433426644,-0.0036054780110239383,9118655.87,108,Low,no active risk flags
+Partner Psi,2026-06,Anchor,Anchor,False,10,132322.23,0.0020009449782818376,-0.015427129328384264,7192167.55,76,Low,no active risk flags
+Partner Hearth,2026-06,Anchor,Anchor,False,11,129102.55,0.050615882703945334,0.12260414705553499,7105394.2,117,Low,no active risk flags
+Partner Compass,2026-06,Anchor,Anchor,False,12,120684.99,-0.020316309575266804,-0.08501166705139597,7234145.45,100,Low,no active risk flags
+Partner Fjord,2026-06,Anchor,Anchor,False,13,115252.24,0.022666908898400683,-0.058806594312906676,6683355.59,118,Low,no active risk flags
+Partner Iota,2026-06,Anchor,Anchor,False,14,88450.12,0.024410355125307502,0.09278282297640943,5411509.59,68,Low,no active risk flags
+Partner Gulf,2026-06,Anchor,Anchor,False,15,81374.37,0.02680249377805136,0.0900587802482312,4244820.81,55,Low,no active risk flags
+Partner Wrenfield,2026-06,Anchor,Anchor,False,16,76550.26000000001,-0.0840259369931645,0.07665370133445287,5114580.99,42,Low,no active risk flags
+Partner Pinnacle,2026-06,Anchor,Anchor,False,17,62249.89,-0.02738780575532796,0.016832443716577952,3731147.74,53,Low,no active risk flags
+Partner Saltmarsh,2026-06,Anchor,Anchor,False,18,62000.45,0.05274159504077461,0.17808725516042917,3149015.0300000003,16,Low,no active risk flags
+Partner Prairie,2026-06,Anchor,Anchor,False,19,59275.46000000001,0.08080453170393104,0.2912634154746945,3230636.45,14,Low,no active risk flags
+Partner Tranquil,2026-06,Anchor,Anchor,False,20,50132.03999999999,-0.032729457827607514,0.06922102396132099,2936204.7399999998,22,Low,no active risk flags
+Partner Marsh,2026-06,Anchor,Anchor,False,21,47974.77,0.032432144361235794,-0.18199226153551984,2931045.6,21,Low,no active risk flags
+Partner Vinehaven,2026-06,Monitor,Monitor,False,1,42906.27,-0.03129550001259278,-0.47423449775050225,2446148.7,90,High,merchant count declining; volume per merchant declining
+Partner Cobalt,2026-06,Monitor,Monitor,False,2,33223.96,-0.03999689204915438,-0.13522223644108292,1964418.04,21,High,merchant count declining; volume per merchant declining
+Partner Ivy,2026-06,Monitor,Monitor,False,3,27915.3,0.029816645299026653,-0.12483216833790842,1523968.23,20,High,merchant count declining; volume per merchant declining
+Partner Elmhurst,2026-06,Monitor,Monitor,False,4,19564.8,-0.2284237958339117,-0.39288133842978895,1035117.0900000001,18,High,merchant count declining; volume per merchant declining
+Partner Lantern,2026-06,Monitor,Monitor,False,5,16141.460000000001,-0.010311506870346196,-0.4298664368562673,782170.65,17,High,merchant count declining; volume per merchant declining
+Partner Turnstone,2026-06,Monitor,Monitor,False,6,15939.1,0.058003343749563556,-0.3908821225637303,948030.3500000001,14,High,merchant count declining; volume per merchant declining
+Partner Tau,2026-06,Monitor,Monitor,False,7,12630.65,-0.0011121081067370648,-0.31414851529874444,693885.85,20,High,merchant count declining; volume per merchant declining
+Partner Fernwood,2026-06,Monitor,Monitor,False,8,12110.2,-0.033475237166073986,-0.17797569535190147,926088.9600000001,13,High,merchant count declining; elevated high-risk merchant count
+Partner Sycamore,2026-06,Monitor,Monitor,False,9,11925.23,0.0014931149402754086,-0.6103942509763983,766422.3200000001,24,High,merchant count declining; volume per merchant declining
+Partner Redwood,2026-06,Monitor,Monitor,False,10,11810.88,-0.13304270529244977,-0.12666935325847847,722968.88,9,High,merchant count declining; volume per merchant declining
+Partner Trailhead,2026-06,Monitor,Monitor,False,11,10680.7,-0.025129759444898172,-0.22909926211656617,711450.34,8,High,merchant count declining; volume per merchant declining
+Partner Thornbury,2026-06,Monitor,Monitor,False,12,10402.34,-0.024480457723562547,-0.4108456362283224,549532.49,16,High,merchant count declining; volume per merchant declining
+Partner Kappa,2026-06,Monitor,Monitor,False,13,10296.62,-0.07392113703196172,-0.49158441373579254,676757.56,12,High,merchant count declining; volume per merchant declining
+Partner Coral,2026-06,Monitor,Monitor,False,14,10138.480000000001,0.010849629096183123,-0.49056267607421133,553177.47,14,High,merchant count declining; volume per merchant declining
+Partner Thistle,2026-06,Monitor,Monitor,False,15,9234.53,-0.035284242911348164,-0.4783399761335163,529875.85,28,High,merchant count declining; volume per merchant declining
+Partner Wildwood,2026-06,Monitor,Monitor,False,16,8339.289999999999,-0.20897885693112864,-0.14647277588518978,477187.01,7,High,merchant count declining; volume per merchant declining
+Partner Yonder,2026-06,Monitor,Monitor,False,17,8248.25,-0.03767572347757138,-0.5090428221383844,503884.38,13,High,merchant count declining; volume per merchant declining
+Partner Drift,2026-06,Monitor,Monitor,False,18,7271.97,-0.01461569589760435,-0.4869930562008644,395487.77999999997,14,High,merchant count declining; volume per merchant declining
+Partner Umberglen,2026-06,Monitor,Monitor,False,19,5091.8,0.008235046000063733,-0.35365222138323704,332208.32,10,High,merchant count declining; volume per merchant declining
+Partner Starling,2026-06,Monitor,Monitor,False,20,4671.31,0.06430103653991275,-0.5663512061280276,311453.68,6,High,merchant count declining; volume per merchant declining
+Partner Silverbrook,2026-06,Monitor,Monitor,False,21,4634.46,0.039548974543886214,-0.652880863111179,259718.58,3,High,merchant count declining; volume per merchant declining
+Partner Nu,2026-06,Monitor,Monitor,False,22,4176.790000000001,-0.5398933257030959,-0.6480728046815222,261319.78,5,High,merchant count declining; volume per merchant declining
+Partner Greenfield,2026-06,Monitor,Monitor,False,23,2128.4300000000003,0.13259545031262487,-0.5275656790759204,115734.28,3,High,merchant count declining; volume per merchant declining
+Partner Frontier,2026-06,Monitor,Monitor,False,24,2114.33,-0.06233656309165824,-0.6824135615725269,121975.08,4,High,merchant count declining; volume per merchant declining
+Partner Alpha,2026-06,Monitor,Monitor,False,25,2094.95,-0.06945367747116697,-0.3102681966996264,108125.70999999999,7,High,merchant count declining; volume per merchant declining
+Partner Atlas,2026-06,Monitor,Monitor,False,26,1986.95,-0.10885488563244995,-0.8465446847587657,114925.92,7,High,merchant count declining; volume per merchant declining
+Partner Eta,2026-06,Monitor,Monitor,False,27,1632.94,-0.1582181339521235,-0.788892498835466,107755.48999999999,5,High,merchant count declining; volume per merchant declining
+Partner Meadow,2026-06,Monitor,Monitor,False,28,1369.2,0.10435401436242477,-0.8402216491709216,78337.4,4,High,merchant count declining; volume per merchant declining
+Partner Millbrook,2026-06,Monitor,Monitor,False,29,642.86,0.016797418701758833,-0.7979952237305178,38459.7,2,High,merchant count declining; volume per merchant declining
+Partner Sigma,2026-06,Monitor,Monitor,False,30,551.4200000000001,0.05603646391910523,-0.7077454711201093,28399.79,2,High,merchant count declining; volume per merchant declining
+Partner Outpost,2026-06,Monitor,Monitor,False,31,297.51,-0.18181564479669585,-0.8050962951144439,15476.46,2,High,merchant count declining; volume per merchant declining
+Partner Tarragon,2026-06,Monitor,Low Priority - Loss-Making Partner,True,32,-1741.9399999999998,0.10222160352824285,-0.4008639962578507,296196.74,7,High,merchant count declining; volume per merchant declining; negative net revenue
+Partner Omega,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,1,42506.78,-0.03650025036829546,-0.10978602249423841,2016500.18,15,Medium,merchant count declining
+Partner Oldstone,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,2,37654.27,0.010649057004648018,-0.1652735887208119,2235219.78,37,Medium,merchant count declining
+Partner Quill,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,3,34884.07,0.041683438115669005,-0.07454254148486686,2102561.7399999998,28,Medium,merchant count declining
+Partner Lumen,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,4,33872.91,0.00528046541151893,-0.06963766374731745,2134477.06,45,Medium,merchant count declining
+Partner Lakeside,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,5,31512.7,0.05790598016664764,-0.045709364305745535,1757426.72,31,Medium,merchant count declining
+Partner Shoreline,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,6,30736.66,0.006170448801685715,-0.002667076151888639,1982459.6,18,Medium,merchant count declining
+Partner Zeta,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,7,27822.78,-0.11605654400463075,-0.10968804708621455,1850731.2800000003,10,Medium,merchant count declining
+Partner Onyx,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,8,26485.57,-0.13139756977581438,-0.2998408928252161,1570046.48,19,Medium,merchant count declining
+Partner Seaglass,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,9,25580.26,0.009800293650698738,-0.09858672668937303,1266489.4700000002,7,Medium,merchant count declining
+Partner Chi,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,10,24995.899999999998,-0.03893248073821538,-0.3958406027483156,1399279.38,29,Medium,merchant count declining
+Partner Current,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,11,24944.63,-0.0023427295023193116,-0.10721364465560171,1337726.24,15,Medium,merchant count declining
+Partner Westbrook,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,12,24433.61,0.0204405910789452,-0.15299045487723412,1158818.58,14,Medium,merchant count declining
+Partner Northbend,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,13,24242.16,0.10069906434607849,-0.23546755449558301,1774015.08,15,Medium,merchant count declining
+Partner Fairview,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,14,22202.230000000003,0.03214331805028628,0.0012722795815172559,1273421.7,17,Medium,merchant count declining
+Partner Gamma,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,15,22073.899999999998,0.12353343365327114,0.06232911732201765,1247295.33,13,Medium,merchant count declining
+Partner Riviera,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,16,20306.27,-0.08188212804134685,-0.11967125198927415,1113824.58,17,Medium,merchant count declining
+Partner Rally,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,17,19666.8,0.021354826647832358,-0.05142709414538348,1074813.0999999999,14,Medium,merchant count declining
+Partner Larchmont,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,18,19206.08,-0.03241051140705718,-0.08898539031511772,1004053.76,19,Medium,merchant count declining
+Partner Pi,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,19,19083.420000000002,-0.006262618670308109,-0.07585074696418385,1001191.0499999999,17,Medium,merchant count declining
+Partner Moraine,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,20,18445.96,-0.012969802839659005,-0.19410479650289447,1153654.4000000001,13,Medium,merchant count declining
+Partner Granite,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,21,18046.54,-0.04731631927608385,-0.3774124423899506,1038127.67,17,Medium,merchant count declining
+Partner Cedar,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,22,17456.36,-0.028192039558332594,-0.0423260516458382,1123003.78,17,Medium,elevated high-risk merchant count
+Partner Beta,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,23,17391.170000000002,0.02999381167577935,0.1200789241460574,891597.73,4,Medium,merchant count declining
+Partner Sundial,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,24,15047.31,-0.08232954180911618,-0.21496533280921334,722434.7199999999,9,Medium,merchant count declining
+Partner Sagebrush,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,25,14985.89,-0.10287879906130167,-0.13430596665786557,885597.7,20,Medium,merchant count declining
+Partner Limestone,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,26,14093.93,-0.012115688007816483,-0.4496275309749389,872395.24,29,Medium,merchant count declining
+Partner Crescent,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,27,13614.59,0.06415820015340326,-0.1744920372584247,727949.14,13,Medium,merchant count declining
+Partner Tidewater,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,28,13263.53,-0.106078446800025,-0.02517951555209724,831880.83,16,Medium,merchant count declining
+Partner Glenwood,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,29,11768.66,0.024914170442468072,-0.011988756906868622,711893.17,9,Medium,merchant count declining
+Partner Seabreeze,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,30,11419.62,-0.21452347411970304,-0.535366451455439,605570.71,7,Medium,merchant count declining
+Partner Laurel,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,31,10230.61,-0.08575470954237865,-0.2859663168089843,586341.74,13,Medium,merchant count declining
+Partner Rosemount,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,32,9846.57,0.041211570491827575,-0.07503010653516916,662747.5,12,Medium,merchant count declining
+Partner Timberline,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,33,9254.27,0.037683239433609635,-0.1776722229996712,503218.0,17,Medium,merchant count declining
+Partner Crest,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,34,9219.4,-0.020322678092012558,-0.30442249438682534,581639.46,6,Medium,merchant count declining
+Partner Clearwater,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,35,9144.0,-0.02822775053531714,-0.19418301088136877,580589.19,17,Medium,merchant count declining
+Partner Magnolia,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,36,8151.05,-0.005337066201781775,-0.3205687345681089,604825.77,12,Medium,merchant count declining
+Partner Xi,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,37,7867.4800000000005,0.07676562028643345,-0.06002121196816744,404755.45999999996,9,Medium,merchant count declining
+Partner Maple,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,38,7696.280000000001,0.12145625533080853,0.04515544450469879,433604.22,7,Medium,merchant count declining
+Partner Pioneer,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,39,7609.470000000001,-0.03830868691368779,-0.16834218980019602,381705.31,6,Medium,volume per merchant declining
+Partner Bluff,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,40,7495.17,-0.15172552166934195,-0.15923094231044593,496000.99,8,Medium,merchant count declining
+Partner Ridge,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,41,7102.540000000001,-0.0388431183697225,-0.1487501871712229,388269.19,9,Medium,merchant count declining
+Partner Vantage,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,42,7089.25,0.054372091432208884,0.006498208272047403,545892.84,4,Medium,merchant count declining
+Partner Pineglen,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,43,6807.84,0.020955875142750796,-0.1892001983989113,449249.55,5,Medium,merchant count declining
+Partner Orbit,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,44,6605.28,0.06416553845452033,-0.3045768668546856,384274.76,11,Medium,merchant count declining
+Partner Ashgrove,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,45,6160.88,0.0044827597469404255,-0.08547669351349498,374431.14999999997,12,Medium,merchant count declining
+Partner Sunridge,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,46,6091.42,0.05981446681999219,-0.08189068688193966,422480.36,6,Medium,merchant count declining
+Partner Mistral,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,47,6077.38,0.04895447680690401,-0.1722558940902467,398067.53,8,Medium,merchant count declining
+Partner Overlook,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,48,5935.45,-0.07575292785813605,-0.32072662435310834,418074.99,4,Medium,merchant count declining
+Partner Stonecrest,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,49,5731.29,-0.12567844134644354,-0.22632855991300735,312558.14999999997,13,Medium,merchant count declining
+Partner Everglade,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,50,5145.95,0.14732680347977217,-0.20057303879286567,288055.94,5,Medium,merchant count declining
+Partner Keystone,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,51,4930.12,-0.05745945956283832,-0.2980353838856754,408183.9799999999,3,Medium,merchant count declining
+Partner Mainstay,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,52,4743.63,0.002446068545173683,-0.17880607928134953,264494.51,6,Medium,merchant count declining
+Partner Summit,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,53,4630.219999999999,-0.060701307954603344,-0.04626199905743846,247400.7,9,Medium,merchant count declining
+Partner Skyline,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,54,4594.589999999999,-0.07428821388719546,-0.34890551288771393,269643.27,5,Medium,merchant count declining
+Partner Nova,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,55,4370.66,0.002006001957857911,-0.30298951612131575,274925.91000000003,4,Medium,merchant count declining
+Partner Cove,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,56,3986.74,-0.06421485821509039,-0.3763584661076225,306567.82,9,Medium,merchant count declining
+Partner Haven,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,57,3947.21,0.008054329649649444,-0.31271235637343686,190552.96000000002,8,Medium,merchant count declining
+Partner Epsilon,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,58,3843.7,-0.052413512998125335,-0.01707546394294998,231869.09999999998,8,Medium,merchant count declining
+Partner Pearl,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,59,3689.07,-0.16416268270924347,-0.22013586683939926,247723.22,6,Medium,merchant count declining
+Partner Mu,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,60,3468.7799999999997,0.05243534535192081,0.08586758707248192,179769.08,5,Medium,merchant count declining
+Partner Goldcrest,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,61,3399.94,0.005906336022710836,0.10891562320975531,209333.14,8,Medium,merchant count declining
+Partner Beacon,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,62,2820.55,-0.10335183044808152,-0.22828634788558616,169178.84,4,Medium,merchant count declining
+Partner Northgate,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,63,2656.58,-0.02220177408075386,-0.2626161972515135,174080.68,6,Medium,merchant count declining
+Partner Bayview,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,64,2577.86,-0.09072002777649836,-0.595376533614174,175594.59,6,Medium,merchant count declining
+Partner Verdant,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,65,2000.0400000000002,-0.1566243722248226,-0.6721756447766332,114450.47,1,Medium,merchant count declining
+Partner Vertex,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,66,1650.05,-0.12672977298001037,-0.28818977714892113,99493.96999999999,2,Medium,merchant count declining
+Partner Grove,2026-06,Low Priority - Some Risk,Low Priority - Some Risk,False,67,860.3900000000001,-0.09382403875779548,-0.35186972347393936,66612.84,5,Medium,merchant count declining
+Partner Jasper,2026-06,Low Priority - Some Risk,Low Priority - Loss-Making Partner,True,68,-858.11,0.013751225678405598,0.06263544388443779,260576.81999999998,6,Medium,merchant count declining; negative net revenue
+Partner Waverly,2026-06,Low Priority - Some Risk,Low Priority - Loss-Making Partner,True,69,-2491.17,-0.07072248168429852,0.09728670219794736,716710.74,11,Medium,merchant count declining; negative net revenue
+Partner Cascade,2026-06,Low Priority - Some Risk,Low Priority - Loss-Making Partner,True,70,-5450.55,0.048194786862925276,0.03584419434657173,1187773.57,10,Medium,merchant count declining; negative net revenue
+Partner Monarch,2026-06,Low Priority,Low Priority,False,1,44111.23,0.11787769540464693,0.1433077661424881,2117119.55,18,Low,no active risk flags
+Partner Peregrine,2026-06,Low Priority,Low Priority,False,2,38270.12,0.05187025684258683,0.06211807743568857,2195382.1599999997,24,Low,no active risk flags
+Partner Rho,2026-06,Low Priority,Low Priority,False,3,37431.16,-0.006411511972785866,-0.09137467923233941,2409115.81,40,Low,no active risk flags
+Partner Mirador,2026-06,Low Priority,Low Priority,False,4,34479.5,0.07235472140762453,0.048725490645950165,1989644.17,16,Low,no active risk flags
+Partner Valleyview,2026-06,Low Priority,Low Priority,False,5,34043.18,-0.03809212012126126,0.0873960447486681,1923608.92,23,Low,no active risk flags
+Partner Springdale,2026-06,Low Priority,Low Priority,False,6,32561.85,0.012329417348997262,0.002664913152162836,1871349.88,40,Low,no active risk flags
+Partner Sapphire,2026-06,Low Priority,Low Priority,False,7,32508.620000000003,0.01439184086201011,-0.015653379320385977,2130737.05,14,Low,no active risk flags
+Partner Tanglewood,2026-06,Low Priority,Low Priority,False,8,32280.15,0.017786988767883333,-0.04253891957059223,1702965.72,21,Low,no active risk flags
+Partner Riverbend,2026-06,Low Priority,Low Priority,False,9,29842.2,-0.052106474538531566,-0.11426309946918384,1971937.74,23,Low,no active risk flags
+Partner Parkside,2026-06,Low Priority,Low Priority,False,10,29783.32,-0.04994712604250795,-0.07345642000015572,1913407.45,30,Low,no active risk flags
+Partner Cliffside,2026-06,Low Priority,Low Priority,False,11,26624.09,-0.06823521182389923,0.13493671365413565,1330793.58,13,Low,no active risk flags
+Partner Oceanview,2026-06,Low Priority,Low Priority,False,12,24069.52,-0.03648046060107005,-0.011502156628384275,1264326.46,17,Low,no active risk flags
+Partner Rockford,2026-06,Low Priority,Low Priority,False,13,23731.92,0.0693759257770785,0.05905353144903257,1431536.08,13,Low,no active risk flags
+Partner Wintergreen,2026-06,Low Priority,Low Priority,False,14,23295.35,0.08513554276121649,0.019476570469013164,1301619.19,22,Low,no active risk flags
+Partner Slate,2026-06,Low Priority,Low Priority,False,15,23131.87,0.02950482070987123,-0.05245029831876099,1213359.09,13,Low,no active risk flags
+Partner Hollow,2026-06,Low Priority,Low Priority,False,16,22876.62,-0.00368574276156939,0.20333425414510548,1406208.81,18,Low,no active risk flags
+Partner Willow,2026-06,Low Priority,Low Priority,False,17,21523.15,-0.01959749428148821,-0.09786536014804045,1185716.52,16,Low,no active risk flags
+Partner Glacier,2026-06,Low Priority,Low Priority,False,18,21199.45,-0.017409034969986085,0.01239605137633638,1164739.5599999998,19,Low,no active risk flags
+Partner Plumeria,2026-06,Low Priority,Low Priority,False,19,21007.94,-0.01228653278861092,0.18105377138547848,1299195.55,16,Low,no active risk flags
+Partner Phi,2026-06,Low Priority,Low Priority,False,20,20545.52,-0.013039335441325434,0.14923985018119693,1264704.17,19,Low,no active risk flags
+Partner Pinewood,2026-06,Low Priority,Low Priority,False,21,19196.56,0.07252077767716936,-0.050961919843492375,962251.7,14,Low,no active risk flags
+Partner Lighthouse,2026-06,Low Priority,Low Priority,False,22,19066.89,-0.005046016272603358,0.007401334988804432,1002548.68,17,Low,no active risk flags
+Partner Plateau,2026-06,Low Priority,Low Priority,False,23,17808.95,0.0072071999899286365,-0.04772485535873312,1216878.01,23,Low,no active risk flags
+Partner Nightingale,2026-06,Low Priority,Low Priority,False,24,17745.78,0.1022745226836457,-0.04612532519298953,910721.74,18,Low,no active risk flags
+Partner Pier,2026-06,Low Priority,Low Priority,False,25,17740.19,-0.06615915578072423,-0.016294183849855672,969180.2899999999,9,Low,no active risk flags
+Partner Crossroads,2026-06,Low Priority,Low Priority,False,26,17448.579999999998,-0.00116890169260645,0.16170366504756936,932627.78,17,Low,no active risk flags
+Partner Opal,2026-06,Low Priority,Low Priority,False,27,16165.22,0.013780757400999634,0.13267284342248972,941223.05,14,Low,no active risk flags
+Partner Thornfield,2026-06,Low Priority,Low Priority,False,28,15945.79,0.1065323799112955,0.13074100610396008,1107245.3,12,Low,no active risk flags
+Partner Underhill,2026-06,Low Priority,Low Priority,False,29,14543.25,0.06448594014929654,-0.030203716433999345,804823.43,11,Low,no active risk flags
+Partner Orchard,2026-06,Low Priority,Low Priority,False,30,14236.369999999999,0.015166754992194935,0.17344714841383152,785501.8800000001,8,Low,no active risk flags
+Partner Driftwood,2026-06,Low Priority,Low Priority,False,31,13520.710000000001,0.046483435480107985,0.04640394966808367,839416.99,12,Low,no active risk flags
+Partner Violetdale,2026-06,Low Priority,Low Priority,False,32,13407.93,0.009127256938162602,-0.08878264207863774,751915.81,14,Low,no active risk flags
+Partner Terracove,2026-06,Low Priority,Low Priority,False,33,12892.900000000001,-0.01666643710141728,-0.041815858112410634,705403.9199999999,6,Low,no active risk flags
+Partner Ironbridge,2026-06,Low Priority,Low Priority,False,34,12466.079999999998,0.024419190339646554,0.22139021061091194,685618.09,8,Low,no active risk flags
+Partner Trailmark,2026-06,Low Priority,Low Priority,False,35,11364.26,0.013108482690426871,0.1622447282318411,615701.98,9,Low,no active risk flags
+Partner Juniper,2026-06,Low Priority,Low Priority,False,36,11324.69,0.08602096916958597,-0.0718486658022807,841331.09,13,Low,no active risk flags
+Partner Shale,2026-06,Low Priority,Low Priority,False,37,9305.58,-0.01682130642375799,0.013240562513973061,472251.77,3,Low,no active risk flags
+Partner Upsilon,2026-06,Low Priority,Low Priority,False,38,9147.68,-0.026487388485976593,0.009296729010829357,595994.73,12,Low,no active risk flags
+Partner Vista,2026-06,Low Priority,Low Priority,False,39,9110.79,0.06071753472262826,-0.07876668159517744,583329.33,13,Low,no active risk flags
+Partner Torchwood,2026-06,Low Priority,Low Priority,False,40,8358.710000000001,-0.008179233986263306,0.01891990011430929,456032.00999999995,12,Low,no active risk flags
+Partner Delta,2026-06,Low Priority,Low Priority,False,41,7811.289999999999,-0.06954848431044156,0.05905550518346977,436194.98000000004,6,Low,no active risk flags
+Partner Lambda,2026-06,Low Priority,Low Priority,False,42,7244.7300000000005,0.06375142282536243,0.021064787951009245,498139.12,9,Low,no active risk flags
+Partner Mosswood,2026-06,Low Priority,Low Priority,False,43,6144.65,0.13321001633980892,-0.09377627018656447,403807.25,5,Low,no active risk flags
+Partner Canyon,2026-06,Low Priority,Low Priority,False,44,5656.37,-0.08571220081727972,-0.05870421011509453,293520.62,5,Low,no active risk flags
+Partner Tundra,2026-06,Low Priority,Low Priority,False,45,4869.49,0.1333085535954353,0.20024181262333465,307246.43,4,Low,no active risk flags
+Partner Stonebridge,2026-06,Low Priority,Low Priority,False,46,4740.03,-0.023687362457468095,0.022052969645169725,271346.34,9,Low,no active risk flags
+Partner Whitfield,2026-06,Low Priority,Low Priority,False,47,4583.77,-0.01696204506741899,-0.06457633060441706,260129.15999999997,7,Low,no active risk flags
+Partner Junction,2026-06,Low Priority,Low Priority,False,48,4262.51,0.02617014089944033,-0.028343697313893967,252539.79,5,Low,no active risk flags
+Partner Lagoon,2026-06,Low Priority,Low Priority,False,49,2311.54,-0.01041448425169361,0.051816524316976684,146724.57,6,Low,no active risk flags
+Partner Silverpeak,2026-06,Low Priority,Low Priority,False,50,2210.3,0.04885657874559107,0.011400184842883583,134311.93,4,Low,no active risk flags
+Partner Ember,2026-06,Low Priority,Low Priority,False,51,2007.48,-0.028278232247446668,-0.02711033139157324,138611.26,8,Low,no active risk flags
+Partner Valemount,2026-06,Low Priority,Low Priority,False,52,1902.1299999999999,-0.09399515115719678,0.026807451672631596,141300.07,3,Low,no active risk flags
+Partner Aurora,2026-06,Low Priority,Low Priority,False,53,843.8100000000001,0.07174973327236718,-0.08297470005216474,47001.39,3,Low,no active risk flags
+Partner Viewpoint,2026-06,Low Priority,Low Priority,False,54,826.6500000000001,0.01233728630057681,0.029958373358949856,62512.53999999999,3,Low,no active risk flags
+Partner Rosewood,2026-06,Low Priority,Low Priority,False,55,341.06000000000006,0.1215948406167077,-0.002211265501269841,21046.72,2,Low,no active risk flags

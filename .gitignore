@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+.ipynb_checkpoints/
+.env*
+*.pem
+*.key
+*.pfx
+*.bak
+*.dump
